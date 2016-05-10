@@ -1,6 +1,7 @@
 L'esercitazione consiste nello sviluppo di client per la chat.
 
 Sono richiesti due applicativi:
+
 1. un client testuale;
 2. un client con interfaccia grafica.
 
